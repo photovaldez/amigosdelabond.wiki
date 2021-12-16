@@ -1,0 +1,1 @@
+En esta pagina encontrarás el proceso de iniciar el compotador y la aplición de EasySlides.
